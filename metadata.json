@@ -1,0 +1,6 @@
+{
+  "name": "Apex Highway",
+  "description": "Fast-paced top-down 3-lane arcade highway racing game with traffic dodging, fuel and coin pickups, progressive speed levels, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
